@@ -21,7 +21,7 @@ A desktop-based **Employee Management System** developed using **Java Swing, JDB
 
 ### Employee Management System Home Page
 
-![Employee Management System Home Page](./Screenshots/Employee%20Management%20System%20Home%20Page.png)
+![Employee Management System Home Page](./Screenshots/Employee%20Management%20System%20Home%20Page%20.png)
 
 ### Login Page
 
@@ -33,11 +33,11 @@ A desktop-based **Employee Management System** developed using **Java Swing, JDB
 
 ### Employee Add Screen
 
-![Employee Add Screen](./Screenshots/Employee%20add%20Screen.png)
+![Employee Add Screen](./Screenshots/Employee%20add%20Screen%20.png)
 
 ### Removal Details
 
-![Removal Details](./Screenshots/Removal%20details.png)
+![Removal Details](./Screenshots/Removal%20details%20.png)
 
 ### Print Data
 
